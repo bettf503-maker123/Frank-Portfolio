@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Frank-Web &Tech Services</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+        <style>
+            :root{
+                --ink:#152A2E;
+                --teal:#1F5C5A;
+                --sand:#F6F1E7;
+                --coral:#D97757;
+                --card:#FFFFFF;
+            }
+            *{box-sizing: border-box;}
+            html,body{margin: 0;background: var(--sand);color: var(--ink);font-family: 'Inter',sans-serif;line-height: 1.55;}
+            h1{font-family: 'Space Grotesk',sans-serif;color: var(--ink);margin: 0;}
+            h2,h3{font-family: 'Space Grotesk',sans-serif;color: var(--ink);margin: 0;}
+            p{margin: 0;}
+            a{color: inherit;text-decoration: none;}
+            .wrap{max-width: 1020px;margin: 0 auto;padding: 0 24px;}
+            nav{position: sticky;top: 0;background: rgba(246,241,231,.92);backdrop-filter: blur(6px);border-bottom: 1px solid rgba(21,42,46,.1);}
+            .navrow{display: flex;align-items: center;justify-content: space-between;padding: 16px 24px;}
+            .brand{font-family: 'Space Grotesk',sans-serif;font-family: 700;font-size: 20px;}
+            .navlinks{display: flex;gap: 26px;font-size: 14px;}
+            .navlinks a:hover{color: var(--coral);}
+            .hero{padding: 76px 0 60px;}
+            .eyebrow{font-size: 14px;color: var(--coral);margin-bottom: 12px;font-weight: 600;}
+            .hero h1{font-size: clamp(32px,5vw,50px);line-height: 1.1;}
+            .hero h1 span{color: var(--teal);}
+            .hero p.lead{margin-top: 18px;font-size: 16px;max-width: 52ch;color: #3f5457;}
+            .cta-row{margin-top: 26px;display: flex;gap: 14px;flex-wrap: wrap;}
+            .btn{display: inline-flex;align-items: center;gap: 8px;padding: 12px 22px;border-radius: 3px;font-size: 14px;font-weight: 600;}
+            .btn-solid{background: var(--coral);color: #fff;}
+            .btn-line{border: 1px solid var(--ink);color: var(--ink);}
+            .section{padding: 56px 0;}
+            .section-head{max-width: 56ch;margin-bottom: 34px;}
+            .section-head .eyebrow{margin-bottom: 8px;}
+            .section-head h2{font-size: clamp(24px,3.2vw,32px);}
+            .skills-grid{display: grid;grid-template-columns: repeat(3,1fr);gap: 16px;}
+            @media(max-width:780px){.skills-grid{grid-template-columns: 1fr;}}
+            .skill-card{background: var(--card);border-radius: 6px;padding: 22px;border: 1px solid rgba(21,42,46,.08);}
+            .skill-card h3{font-size: 17px;margin-bottom: 8px;color: var(--teal);}
+            .skill-card p{font-size: 14px;color: #4a5c5e;}
+            .project-grid{display: grid;grid-template-columns: repeat(2,1fr);gap: 18px;}
+            @media(max-width:700px){.project-grid{grid-template-columns: 1fr;}}
+            .project-card{background: var(--card);border-radius: 6px;padding: 22px;border: 1px solid rgba(21,42,46,.08);display: flex;flex-direction: column;}
+            .project-tag{display: inline-block;font-size: 11px;font-weight: 600;letter-spacing: .3px;color: var(--teal);background: #e6efee;padding: 3px 10px;border-radius: 20px;margin-bottom: 12px;width: fit-content;}
+            .project-card h3{font-size: 18px;margin-bottom: 6px;}
+            .project-card p{font-size: 14px;color: #4a5c5e;margin-bottom: 16px;flex-grow: 1;}
+            .project-link{font-size: 13px;font-weight: 600;color: var(--coral);}
+            .project-link:hover{text-decoration: underline;}
+            .contact-card{background: var(--ink);color: var(--sand);border-radius: 6px;padding: 40px;text-align: center;}
+            .contact-card h2{color: #fff;font-size: clamp(22px,3vw,30px);margin-bottom: 10px;}
+            .contact-card p{color: #cfe0de;font-size: 15px;margin-bottom: 24px;max-width: 46ch;margin-left: auto;margin-right: auto;}
+            footer{padding: 30px 0;border-top: 1px solid rgba(21,42,46,.1);}
+            .foot-row{display: flex;justify-content: space-between;flex-wrap: wrap;gap: 10px;font-size: 13px;color: #6b7c7e;}
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class="navrow">
+                <div class="brand">Frank</div>
+                <div class="navlinks">
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="eyebrow">Web Developer &amp; Tech Support</div>
+            <h1>I build simple tools that <span>actually get used.</span></h1>
+            <p class="lead">Websites business tools, and Excel systems for schools and small businesses, built to solve a real problem, now just look nice.</p>
+            <div class="cta-row">
+                <a class="btn btn-solid" href="https://wa.me/254792558123?text=Hello%20Frank%C%20I%27d%20like%20to%20talk%20about%20a%20project">Start a project</a>
+                <a class="btn btn-line" href="#projects">See my work</a>
+            </div>
+        </header>
+
+        <section class="section" id="skills">
+            <div class="wrap">
+                <div class="section-head">
+                    <div class="eyebrow">What I do</div>
+                    <h2>Three ways I can help.</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Web Development</h3>
+                        <p>Custom websites for salons, restaurants, and small bunisses, built fast and designed to actually brings in  bookings and orders.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Business &amp; Excel Tools</h3>
+                        <p>Fee trackers, admissions systems, and spreadsheets with real formulas (VLOOUP, SUMIF, conditional formatting) that save hours of manual work.</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>General Tech Help</h3>
+                        <p>Comfortable troubleshooting, setting up tools, and explaining the tech side clearly, no jargon,just things that work.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="wrap">
+                <div class="section-head">
+                    <div class="eyebrow">Projects</div>
+                    <h2>Recent work.</h2>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div class="project-tag">Website</div>
+                        <h3>Salon Website</h3>
+                        <p>A booking-ready website for a salon business, with services, pricing, and a WhatsApp booking button built in.</p>
+                        <a class="project-link" href="https://bettf503-maker123.github.io/Salon-site/" target="_blank" rel="noopener">View live tool &rarr;</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-tag">School Tool</div>
+                        <h3>Fee Tracker</h3>
+                        <p>Tracks who has paid, who owes, and how much, with search and CSV export so records open straight in Excel.</p>
+                        <a class="project-link" href="https://bettf503-maker123.github.io/Fee-tracker/" target="_blank" rel="noopener">View live tool &rarr;</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-tag">School Tool</div>
+                        <h3>Admissions Tracker</h3>
+                        <p>Shows total students admitted and a live breakdown by grade (PP1 through Grade 9) for CBC  schools.</p>
+                        <a class="project-link" href="https://bettf503-maker.github.io/Admission-Tracker/" target="_blank" rel="noopener">View live tool &rarr;</a>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-tag">School Tool</div>
+                        <h3>Results Portal</h3>
+                        <p>Records marks per subject and automatically assigns each student a CBC performance level.</p>
+                        <a class="project-link" href="https://bettf503-maker123.github.io/Results-portal/" target="_blank" rel="noopener">View live tool &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="wrap">
+                <div class="contact-card">
+                    <h2>Have a project in mind?</h2>
+                    <p>Tell me what you're trying to solve, a website, a tracking system, or something else, and I'll tell you honestly what it'll take.</p>
+                    <a class="btn btn-solid" href="https://wa.me/254792558123?text=Hello%20Frank%2C%20I%27d%20like%20to%20talk%20about%20a%20project">Message me on WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="wrap foot-row">
+                <div>© 2026 Frank</div>
+                <div>Web development &amp; tech support, Kenya</div>
+            </div>
+        </footer>
+    </body>
+</html>
